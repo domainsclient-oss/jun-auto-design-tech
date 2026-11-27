@@ -41,7 +41,7 @@ export function Contact() {
 
             <h3 className="font-display text-sub font-semibold uppercase">Contact information</h3>
             <p className="mt-3 max-w-sm text-body text-white/75">
-              Write, call or visit us at SIPCOT Industrial Park, Sriperumbudur.
+              Write to us or visit us at SIPCOT Industrial Park, Sriperumbudur.
             </p>
 
             <ul className="mt-10 flex flex-col gap-2 pb-24 lg:pb-32">

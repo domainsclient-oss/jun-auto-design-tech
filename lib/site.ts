@@ -40,8 +40,8 @@ export type ContactDetails = {
 export const contactDetails: ContactDetails = {
   address:
     "No G133, SF No. 149/1, SIPCOT Industrial Park,\nVallam, Sriperumbadur, Kunnam,\nKancheepuram, Tamil Nadu - 631 604.",
-  // TODO: placeholder number, replace with the real phone number before launch.
-  phone: "1234567890",
+  // Not shown on the site. Add a number here (e.g. "+91 44 1234 5678") to show it in Contact and the footer again.
+  phone: null,
   email: "info@jundesigntech.in",
   hours: null,
 };
