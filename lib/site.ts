@@ -94,8 +94,8 @@ export const services = [
       "Material and texture selection support",
       "Prototype sampling and design validation",
     ],
-    image: "/images/what-we-do-design-tech.jpg",
-    imageAlt: "Team member checking a stitched trim panel against labelled master samples on the pattern board",
+    image: "/images/service-design-interior.jpg",
+    imageAlt: "Designer working on a 3D CAD model of a car interior with seats and dashboard",
   },
   {
     id: "post-processing",
