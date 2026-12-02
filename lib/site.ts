@@ -94,8 +94,8 @@ export const services = [
       "Material and texture selection support",
       "Prototype sampling and design validation",
     ],
-    image: "/images/service-design-interior.jpg",
-    imageAlt: "Designer working on a 3D CAD model of a car interior with seats and dashboard",
+    image: "/images/service-design-interior-zoom.jpg",
+    imageAlt: "3D CAD model of a car interior with seats and dashboard on a designer's monitor, hand on the keyboard",
   },
   {
     id: "post-processing",
