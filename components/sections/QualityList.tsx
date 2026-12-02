@@ -114,6 +114,7 @@ export function QualityList({ heading }: { heading: ReactNode }) {
                 alt={step.imageAlt}
                 fill
                 sizes="(min-width: 1024px) 40vw, 100vw"
+                style={{ objectPosition: step.imagePosition }}
                 loading={index === 0 ? "eager" : "lazy"}
                 className={`object-cover transition-[opacity,scale] duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] ${
                   index === active ? "scale-100 opacity-100" : "scale-105 opacity-0"

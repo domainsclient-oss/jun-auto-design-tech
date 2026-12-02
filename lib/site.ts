@@ -94,8 +94,8 @@ export const services = [
       "Material and texture selection support",
       "Prototype sampling and design validation",
     ],
-    image: "/images/service-design-interior.jpg",
-    imageAlt: "Designer working on a 3D CAD model of a car interior with seats and dashboard",
+    image: "/images/what-we-do-design-tech.jpg",
+    imageAlt: "Team member checking a stitched trim panel against labelled master samples on the pattern board",
   },
   {
     id: "post-processing",
@@ -108,8 +108,8 @@ export const services = [
       "Hot melt lamination of multi-layer materials",
       "Precision cutting to exact specifications",
     ],
-    image: "/images/service-post-automated.jpg",
-    imageAlt: "Automated production line processing perforated and embossed car seat leather panels while a technician monitors on a tablet",
+    image: "/images/what-we-do-post-processing.jpg",
+    imageAlt: "Automated cutting table cutting car interior panels from perforated material as operators collect the cut pieces",
   },
 ] as const;
 
@@ -123,8 +123,8 @@ export const processes = [
     description:
       "Every project begins with careful study of the customer's design intent. Our team develops patterns, layouts and technical specifications that balance aesthetics, function and manufacturability.",
     highlights: ["Requirement study", "Pattern development", "Sample approval"],
-    image: "/images/process-design-interior.jpg",
-    imageAlt: "Designer sketching car seats and dashboard interiors beside a drawing tablet and material swatches",
+    image: "/images/process-design-development.jpg",
+    imageAlt: "Team member matching a cut trim pattern against labelled master samples on the pattern board",
   },
   {
     id: "perforation",
@@ -170,37 +170,42 @@ export const processes = [
     description:
       "Processed materials are cut to precise shapes and dimensions according to approved patterns, ensuring accurate fit and minimal waste for downstream assembly.",
     highlights: ["Pattern-accurate cutting", "Optimised nesting", "Clean, precise edges"],
-    image: "/images/process-cutting-cnc.jpg",
-    imageAlt: "Automated cutting head cutting car seat panels from tan leather on a CNC cutting table",
+    image: "/images/process-cutting.jpg",
+    imageAlt: "Operator lifting stacks of precision-cut panels from the automated cutting table",
   },
 ] as const;
 
 export const qualitySteps = [
   {
     title: "Incoming Material Inspection",
-    image: "/images/process-embossing.jpg",
-    imageAlt: "Close-up of a finished leather surface ready for inspection",
+    image: "/images/qc-incoming-material.jpg",
+    imageAlt: "Inspector checking the edge and backing of a sheet of seat material on the inspection table",
+    // Part of the photo kept in view when the frame crops it (CSS object-position).
+    imagePosition: "62% center",
     description:
       "Raw materials are checked for specification, colour, thickness and visual defects before they enter production.",
   },
   {
     title: "In-Process Checks",
-    image: "/images/process-lamination.jpg",
-    imageAlt: "Production machinery running on the shop floor",
+    image: "/images/qc-in-process.jpg",
+    imageAlt: "Operator setting the press while cut panels lie on the machine bed",
+    imagePosition: "55% center",
     description:
       "Operators and inspectors verify process parameters and output at each stage: perforation, embossing, lamination and cutting.",
   },
   {
     title: "Final Inspection",
-    image: "/images/qc-inspection.jpg",
-    imageAlt: "Team member presenting finished material panels",
+    image: "/images/qc-final-inspection.jpg",
+    imageAlt: "Inspector comparing a finished stitched panel with the approved master samples",
+    imagePosition: "50% center",
     description:
       "Finished parts are inspected for dimensions, appearance and finish against approved samples and customer standards.",
   },
   {
     title: "Traceability & Documentation",
-    image: "/images/qc-traceability.jpg",
-    imageAlt: "Quality inspector scanning a batch label on car seat panels and logging it on a tablet",
+    image: "/images/qc-traceability-records.jpg",
+    imageAlt: "Team reviewing production, quality and maintenance records on the plant's monitoring board",
+    imagePosition: "52% center",
     description:
       "Inspection records are maintained so every batch can be traced, reviewed and continuously improved.",
   },
