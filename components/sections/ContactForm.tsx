@@ -6,9 +6,9 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Textarea } from "@/components/ui/textarea";
-import { services } from "@/lib/site";
+import { contactDetails, services } from "@/lib/site";
 
-type Status = "idle" | "submitting" | "success";
+type Status = "idle" | "submitting" | "success" | "error";
 type Errors = Partial<Record<"name" | "email" | "phone" | "message", string>>;
 
 // shadcn fields restyled for the light contact card: soft grey fill, rounded, darker edge on hover and focus.
@@ -49,10 +49,20 @@ export function ContactForm() {
     if (Object.keys(nextErrors).length > 0) return;
 
     setStatus("submitting");
-    // TODO: send `data` to the company's enquiry endpoint (email service, CRM or API route).
-    await new Promise((resolve) => setTimeout(resolve, 700));
-    form.reset();
-    setStatus("success");
+    // Saved as a row in the enquiries Google Sheet by app/api/enquiry/route.ts.
+    try {
+      const response = await fetch("/api/enquiry", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(Object.fromEntries(data)),
+      });
+      if (!response.ok) throw new Error(`Enquiry failed (${response.status})`);
+      form.reset();
+      setStatus("success");
+    } catch {
+      // Keep what the visitor typed so they can try again.
+      setStatus("error");
+    }
   }
 
   if (status === "success") {
@@ -174,6 +184,12 @@ export function ContactForm() {
       </Field>
 
       <div className="sm:col-span-2">
+        {status === "error" && (
+          <p className="mb-4 text-small font-medium text-rose-700" role="alert">
+            Sorry, your enquiry could not be sent. Please try again
+            {contactDetails.email ? ` or email us at ${contactDetails.email}` : ""}.
+          </p>
+        )}
         <Button type="submit" size="cta" disabled={status === "submitting"} className="w-full rounded-[0.75rem] sm:w-auto">
           {status === "submitting" ? "Sending…" : "Send enquiry"}
         </Button>

@@ -57,11 +57,11 @@ export function Hero() {
           <div className="absolute inset-y-0 left-0 right-0 animate-[clip-reveal_1.3s_var(--ease-premium)_0.1s_both] overflow-hidden sm:left-[22%]">
             <Image
               src="/images/hero-interior.jpg"
-              alt="Team member smoothing a finished black seat cover on the line"
+              alt="Black leather seats with red piping and red seat belts"
               fill
               preload
               sizes="(min-width: 1280px) 40vw, (min-width: 640px) 78vw, 100vw"
-              className="animate-drift object-cover object-[45%_center]"
+              className="animate-drift object-cover"
             />
           </div>
 
@@ -97,7 +97,7 @@ export function Hero() {
 
           <p className="absolute right-5 top-5 flex animate-[hero-rise_0.9s_var(--ease-premium)_0.9s_both] items-center gap-3 bg-charcoal-950/85 px-4 py-3 text-small font-medium text-white sm:right-8 sm:top-8">
             <span className="h-2 w-2 bg-rose-600" aria-hidden />
-            Seat cover finishing on our line
+            Black leather with red piping
           </p>
         </Parallax>
       </div>
