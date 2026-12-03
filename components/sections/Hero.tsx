@@ -56,7 +56,7 @@ export function Hero() {
         <Parallax className="relative h-[62svh] overflow-hidden bg-charcoal-950 sm:h-[72svh] xl:col-span-6 xl:h-auto">
           <div className="absolute inset-y-0 left-0 right-0 animate-[clip-reveal_1.3s_var(--ease-premium)_0.1s_both] overflow-hidden sm:left-[22%]">
             <Image
-              src="/images/hero-main.jpg"
+              src="/images/hero-interior.jpg"
               alt="Team member smoothing a finished black seat cover on the line"
               fill
               preload
