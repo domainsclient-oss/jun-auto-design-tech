@@ -178,34 +178,34 @@ export const processes = [
 export const qualitySteps = [
   {
     title: "Incoming Material Inspection",
-    image: "/images/qc-incoming-material.jpg",
-    imageAlt: "Inspector checking the edge and backing of a sheet of seat material on the inspection table",
+    image: "/images/process-embossing.jpg",
+    imageAlt: "Close-up of a finished leather surface ready for inspection",
     // Part of the photo kept in view when the frame crops it (CSS object-position).
-    imagePosition: "62% center",
+    imagePosition: "center",
     description:
       "Raw materials are checked for specification, colour, thickness and visual defects before they enter production.",
   },
   {
     title: "In-Process Checks",
-    image: "/images/qc-in-process.jpg",
-    imageAlt: "Operator setting the press while cut panels lie on the machine bed",
-    imagePosition: "55% center",
+    image: "/images/process-lamination.jpg",
+    imageAlt: "Production machinery running on the shop floor",
+    imagePosition: "center",
     description:
       "Operators and inspectors verify process parameters and output at each stage: perforation, embossing, lamination and cutting.",
   },
   {
     title: "Final Inspection",
-    image: "/images/qc-final-inspection.jpg",
-    imageAlt: "Inspector comparing a finished stitched panel with the approved master samples",
-    imagePosition: "50% center",
+    image: "/images/qc-inspection.jpg",
+    imageAlt: "Team member presenting finished material panels",
+    imagePosition: "center",
     description:
       "Finished parts are inspected for dimensions, appearance and finish against approved samples and customer standards.",
   },
   {
     title: "Traceability & Documentation",
-    image: "/images/qc-traceability-records.jpg",
-    imageAlt: "Team reviewing production, quality and maintenance records on the plant's monitoring board",
-    imagePosition: "52% center",
+    image: "/images/qc-traceability.jpg",
+    imageAlt: "Quality inspector scanning a batch label on car seat panels and logging it on a tablet",
+    imagePosition: "center",
     description:
       "Inspection records are maintained so every batch can be traced, reviewed and continuously improved.",
   },
