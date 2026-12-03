@@ -108,7 +108,7 @@ export const services = [
       "Hot melt lamination of multi-layer materials",
       "Precision cutting to exact specifications",
     ],
-    image: "/images/what-we-do-post-processing.jpg",
+    image: "/images/process-cutting-cnc.jpg",
     imageAlt: "Automated cutting table cutting car interior panels from perforated material as operators collect the cut pieces",
   },
 ] as const;
@@ -123,7 +123,7 @@ export const processes = [
     description:
       "Every project begins with careful study of the customer's design intent. Our team develops patterns, layouts and technical specifications that balance aesthetics, function and manufacturability.",
     highlights: ["Requirement study", "Pattern development", "Sample approval"],
-    image: "/images/process-design-development.jpg",
+    image: "/images/process-design-interior.jpg",
     imageAlt: "Team member matching a cut trim pattern against labelled master samples on the pattern board",
   },
   {
