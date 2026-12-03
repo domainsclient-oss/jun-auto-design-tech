@@ -1,6 +1,7 @@
 /**
  * Server-only helper that appends a row to the enquiries Google Sheet with a service account.
- * Reads GOOGLE_SERVICE_ACCOUNT_EMAIL, GOOGLE_PRIVATE_KEY and GOOGLE_SHEET_ID from the environment.
+ * Reads GOOGLE_SERVICE_ACCOUNT_EMAIL, GOOGLE_PRIVATE_KEY, GOOGLE_SHEET_ID and (optional)
+ * GOOGLE_SHEET_TAB_NAME from the environment.
  * Uses Node's crypto to sign the Google login, so no extra packages are needed.
  */
 import { createSign } from "node:crypto";
@@ -65,15 +66,22 @@ async function sheetsRequest(path: string, init: RequestInit = {}) {
 
 export const ENQUIRY_HEADERS = ["Submitted (IST)", "Name", "Company", "Email", "Phone", "Service", "Message"];
 
+/** A range on the tab named in GOOGLE_SHEET_TAB_NAME, or on the first tab when it is not set. */
+function tabRange(cells: string) {
+  const tab = process.env.GOOGLE_SHEET_TAB_NAME?.trim();
+  // Tab names are quoted, with any ' inside doubled, so names with spaces work.
+  return encodeURIComponent(tab ? `'${tab.replace(/'/g, "''")}'!${cells}` : cells);
+}
+
 /**
- * Adds one row to the first tab of the sheet. Values are stored as plain text (RAW), so
- * nothing a visitor types is ever run as a spreadsheet formula. A header row is written first
- * if the tab is empty.
+ * Adds one row to the enquiries tab. Values are stored as plain text (RAW), so nothing a
+ * visitor types is ever run as a spreadsheet formula. A header row is written first if the
+ * tab is empty.
  */
 export async function appendEnquiryRow(values: string[]) {
-  const firstRow = (await sheetsRequest("/values/A1:G1")) as { values?: string[][] };
+  const firstRow = (await sheetsRequest(`/values/${tabRange("A1:G1")}`)) as { values?: string[][] };
   const rows = firstRow.values?.length ? [values] : [ENQUIRY_HEADERS, values];
-  await sheetsRequest("/values/A1:append?valueInputOption=RAW&insertDataOption=INSERT_ROWS", {
+  await sheetsRequest(`/values/${tabRange("A1")}:append?valueInputOption=RAW&insertDataOption=INSERT_ROWS`, {
     method: "POST",
     body: JSON.stringify({ values: rows }),
   });

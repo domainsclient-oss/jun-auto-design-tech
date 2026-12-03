@@ -49,7 +49,7 @@ export function ContactForm() {
     if (Object.keys(nextErrors).length > 0) return;
 
     setStatus("submitting");
-    // Saved as a row in the enquiries Google Sheet by app/api/enquiry/route.ts.
+    // app/api/enquiry/route.ts saves it to the enquiries Google Sheet and emails it to the team.
     try {
       const response = await fetch("/api/enquiry", {
         method: "POST",
