@@ -108,8 +108,8 @@ export const services = [
       "Hot melt lamination of multi-layer materials",
       "Precision cutting to exact specifications",
     ],
-    image: "/images/process-cutting-cnc.jpg",
-    imageAlt: "Automated cutting table cutting car interior panels from perforated material as operators collect the cut pieces",
+    image: "/images/what-we-do-post-processing-pattern.jpg",
+    imageAlt: "Tan leather car seat with an embossed diamond pattern, perforation holes in every diamond and fine stitching",
   },
 ] as const;
 
@@ -170,8 +170,8 @@ export const processes = [
     description:
       "Processed materials are cut to precise shapes and dimensions according to approved patterns, ensuring accurate fit and minimal waste for downstream assembly.",
     highlights: ["Pattern-accurate cutting", "Optimised nesting", "Clean, precise edges"],
-    image: "/images/process-cutting.jpg",
-    imageAlt: "Operator lifting stacks of precision-cut panels from the automated cutting table",
+    image: "/images/process-cutting-pattern.jpg",
+    imageAlt: "Automated cutting head cutting seat panels from perforated, diamond-embossed leather, with finished pattern-shaped pieces on the table",
   },
 ] as const;
 
